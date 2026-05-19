@@ -1,0 +1,31 @@
+This file contains any messages produced by compilers while
+running configure, to aid debugging if configure makes a mistake.
+
+configure:537: checking for gunzip
+configure:577: checking for flex
+configure:611: checking for yywrap in -ll
+configure:630: cc -o conftest    conftest.c -ll   1>&5
+./configure: 1: eval: cc: not found
+configure: failed program was:
+#line 619 "configure"
+#include "confdefs.h"
+/* Override any gcc2 internal prototype to avoid an error.  */
+/* We use char because int might match the return type of a gcc2
+    builtin and then its argument prototype would still apply.  */
+char yywrap();
+
+int main() {
+yywrap()
+; return 0; }
+configure:657: checking for bison
+configure:657: checking for byacc
+configure:690: checking for gcc
+configure:803: checking whether the C compiler (cc  ) works
+configure:819: cc -o conftest    conftest.c  1>&5
+./configure: 1: eval: cc: not found
+configure: failed program was:
+
+#line 814 "configure"
+#include "confdefs.h"
+
+main(){return(0);}
