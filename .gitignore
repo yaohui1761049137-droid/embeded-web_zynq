@@ -3,3 +3,6 @@ build/
 *~
 *.tar.gz
 /tmp/
+package/cgi-bin/debug.cgi
+.agents/
+.claude/

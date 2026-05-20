@@ -25,7 +25,7 @@ int main() {
     }
 
     /* Send fixed test data */
-    const char *data = "Hello from LubanCat Boa Server!\r\n";
+    const char *data = "Hello from Boa Server!\r\n";
     int len = strlen(data);
     int sent = serial_send(fd, data, len);
 
