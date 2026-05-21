@@ -136,7 +136,7 @@ scp_nopw(f"{PKG}/etc/boa.conf", "/etc/")
 scp_nopw(f"{PKG}/etc/mime.types", "/etc/")
 
 print("=== Setting permissions ===")
-ssh_nopw("chmod 755 /usr/sbin/boa /home/www/cgi-bin/* && chmod 644 /home/www/* /etc/boa.conf /etc/mime.types && chmod 777 /tmp/boa_sessions && chmod 666 /dev/ttyPS0")
+ssh_nopw("chmod 755 /usr/sbin/boa /home/www/cgi-bin /home/www/cgi-bin/* && chmod 644 /home/www/* /etc/boa.conf /etc/mime.types && chmod 777 /tmp/boa_sessions && chmod 666 /dev/ttyPS0")
 
 print("=== Verification ===")
 out, err, rc = ssh_nopw("ls -la /usr/sbin/boa /home/www/ /home/www/cgi-bin/ /etc/boa.conf 2>&1")
